@@ -1,0 +1,2 @@
+# savej_idrishi_tech
+# Savej Idrishi - Portfolio Website  Hi 👋 I am Savej Idrishi, a Full Stack Developer passionate about building responsive and modern web applications.  ## 🚀 Skills - HTML, CSS, JavaScript   - React, Node.js, MongoDB   - Git & GitHub    ## 📌 Projects - Portfolio Website   - To-Do App   - E-commerce Website    ## 🌐 Live Demo https://yourusername.github.io/savej_idrishi_tech  ## 📫 Contact Email: your-email@gmail.com   LinkedIn: https://linkedin.com/in/yourprofile  
